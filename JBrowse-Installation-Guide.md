@@ -20,4 +20,6 @@ To upload custom annotation tracks, use the following command if they are in GFF
 
 The custom annotation should automatically be added to the list of tracks when looking at JBrowse. Once fully installed and set up, and provided the necessary changes are made to the `webBlat.c` source file to specify the JBrowse directory location and reference sequence folder, the two should work just fine, and clicking the JBrowse link should open a JBrowse instance right in the browser with a custom track called "Hits" that shows the webBlat result.
 
+[JBrowse Link from BLAT](https://i.imgur.com/YmlDsEF.jpg)
 
+[Custom Hits Annotation Track](https://i.imgur.com/Y8wAZBy.jpg)
